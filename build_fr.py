@@ -124,7 +124,7 @@ ALT = {
  "A private dinner hosted by Marc Azzi at Cheriff Tabet Gallery, Beirut, one long table under red light":"Un dîner privé organisé par Marc Azzi à la Galerie Cheriff Tabet, Beyrouth, une longue table sous lumière rouge",
 }
 
-NAV = {'skip':'Aller au contenu','nav-private':'Privé','nav-brands':'Marques','nav-concepts':'Projets','nav-about':'À propos','nav-faq':'FAQ','nav-contact':'Contact'}
+NAV = {'skip':'Aller au contenu','nav-private':'Privé','nav-brands':'Marques','nav-concepts':'Projets','nav-weddings':'Mariages','nav-redroom':'Red Room','nav-about':'À propos','nav-faq':'FAQ','nav-contact':'Contact'}
 TAGS = {'tag-fashion':'Mode','tag-jewellery':'Joaillerie','tag-beauty':'Beauté','tag-spirits':'Spiritueux','tag-automotive':'Automobile','tag-culture':'Culture & Arts'}
 FOOT = {'footer-tagline':'Nous concevons les lieux qui rassemblent','footer-location':'Beyrouth, Liban','copyright':'© 2026 Atelier Sans Titre. Tous droits réservés.','ecosystem':"Fait partie de l'écosystème créatif Azzi Studios.",'legal-privacy':'Confidentialité','legal-notice':'Mentions légales'}
 
