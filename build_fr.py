@@ -163,7 +163,7 @@ PAGES = {
         'work-desc':'Études des lieux que nous concevons.',
         'location-sub':'Notre base. Notre perspective.',
         'location-heading':'Beyrouth<br><span class="arrow">→ Liban</span>',
-        'location-body':"Atelier Sans Titre est un studio de scénographie événementielle fondé à Beyrouth en 2026 par Marc Azzi, architecte. Nous concevons des <a href=\"weddings.html\">mariages</a>, des <a href=\"private.html\">événements privés</a>, des <a href=\"brand-experiences.html\">événements de marque et d'entreprise</a> et des <a href=\"fashion-shows.html\">défilés</a> partout au Liban, et dans la région quand un projet le demande.",
+        'location-body':"Atelier Sans Titre est un studio de scénographie événementielle fondé à Beyrouth en 2026 par Marc Azzi, architecte et scénographe. Nous concevons des <a href=\"weddings.html\">mariages</a>, des <a href=\"private.html\">événements privés</a>, des <a href=\"brand-experiences.html\">événements de marque et d'entreprise</a> et des <a href=\"fashion-shows.html\">défilés</a> partout au Liban, et dans la région quand un projet le demande.",
         'insta-label':'Suivez-nous sur Instagram',
         'cta-title':'Parlez-nous de votre événement.',
         'cta-body':'Réservations ouvertes pour 2027. Une date, un lieu, le nombre d\'invités. Nous répondrons par un espace.',
