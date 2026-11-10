@@ -235,7 +235,7 @@ PAGES = {
     fr_desc="Écrivez à Atelier Sans Titre : mariages, événements privés, événements de marque et défilés. E-mail, WhatsApp ou téléphone, depuis Beyrouth.",
     en_toggle_href="fr/contact.html", fr_toggle_href="../contact.html",
     fr_map={**NAV, **FOOT,
-        'enq-date':'Date','enq-place':'Lieu','enq-guests':'Invités','enq-budget':'Budget global','enq-b0':'Choisir','enq-b1':'Moins de 25 000 $','enq-b2':'De 25 000 à 75 000 $','enq-b3':'75 000 $ et plus','enq-wa':'Envoyer sur WhatsApp','enq-mail':'Envoyer par email',
+        'enq-date':'Date','enq-place':'Lieu','enq-guests':'Invités','enq-budget':'Budget global','enq-b0':'Choisir','enq-b1':'Moins de 25 000 $','enq-b2':'De 25 000 à 75 000 $','enq-b3':'75 000 $ et plus','enq-name':'Nom','enq-email':'Email','enq-send':'Envoyer','enq-wa':'Envoyer sur WhatsApp',
         'contact-lead':"Parlez-nous de votre événement. Une date, un lieu, le nombre d'invités. Nous répondrons par un espace.",
         'location-h1':'Écrivez-nous.',
         "contact-kicker":"Contact",
