@@ -34,6 +34,8 @@
   <link rel="preload" href="../Fonts/Syne-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <noscript><style>.rv,.rv-fade,.rv-m{opacity:1!important;transform:none!important}</style></noscript>
   <style>
+    @font-face { font-family: 'Syne Fallback'; src: local('Arial'), local('Roboto'); font-weight: 400 500; size-adjust: 97.7%; ascent-override: 94.7%; descent-override: 28.1%; line-gap-override: 0.0%; }
+    @font-face { font-family: 'Syne Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'), local('Roboto Bold'); font-weight: 600 800; size-adjust: 114.8%; ascent-override: 80.5%; descent-override: 23.9%; line-gap-override: 0.0%; }
     @font-face { font-family: 'Syne'; src: url('../Fonts/Syne-Regular.woff2') format('woff2'), url('../Fonts/Syne-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
     @font-face { font-family: 'Syne'; src: url('../Fonts/Syne-Medium.woff2') format('woff2'), url('../Fonts/Syne-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
     @font-face { font-family: 'Syne'; src: url('../Fonts/Syne-SemiBold.woff2') format('woff2'), url('../Fonts/Syne-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
@@ -53,7 +55,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Syne', Helvetica, Arial, sans-serif;
+      font-family: 'Syne', 'Syne Fallback', Helvetica, Arial, sans-serif;
       font-weight: 400;
       background: var(--bg);
       color: var(--text);
@@ -76,11 +78,11 @@
       height: 80px;
     }
 
-    .nav-logo { font-family: 'Syne', sans-serif; font-size: 21px; font-weight: 700; letter-spacing: -0.01em; word-spacing: 0.55em; text-transform: uppercase; white-space: nowrap; }
+    .nav-logo { font-family: 'Syne', 'Syne Fallback', sans-serif; font-size: 21px; font-weight: 700; letter-spacing: -0.01em; word-spacing: 0.55em; text-transform: uppercase; white-space: nowrap; }
     .st-mark { display:inline-block; text-decoration:none; }
-    .brand-wm { font-family: 'Syne', sans-serif !important; font-size: 22px !important; font-weight: 700; letter-spacing: -0.01em; text-transform: uppercase; white-space: nowrap; }
+    .brand-wm { font-family: 'Syne', 'Syne Fallback', sans-serif !important; font-size: 22px !important; font-weight: 700; letter-spacing: -0.01em; text-transform: uppercase; white-space: nowrap; }
     .lang-toggle { justify-self: end; display: flex; align-items: center; gap: 10px; }
-    .lang-btn { font-family: 'Syne', sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; background: none; border: none; cursor: pointer; padding: 4px 2px; color: var(--text); opacity: 0.55; transition: opacity 0.2s; }
+    .lang-btn { font-family: 'Syne', 'Syne Fallback', sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; background: none; border: none; cursor: pointer; padding: 4px 2px; color: var(--text); opacity: 0.55; transition: opacity 0.2s; }
     .lang-btn.active { color: var(--text); opacity: 1; box-shadow: inset 0 -1px 0 currentColor; } .lang-btn:hover:not(.active) { opacity: 0.7; } .lang-sep { display: inline; opacity: 0.55; }
     .nav-links { display: flex; gap: 36px; list-style: none; }
     .nav-links a { font-size: 12px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; position: relative; }
@@ -341,6 +343,8 @@
       .cta-link { position: relative; }
       .cta-link::after { content: ''; position: absolute; left: -8px; right: -8px; top: -12px; bottom: -12px; border: none; }
     }
+    /* ── DEC 2026 PASS: legibility and touch ── */
+    .lang-btn { font-size: 11px; }
   </style>
 </head>
 <body>
@@ -371,9 +375,9 @@
 
   <!-- LOCATION HERO -->
   <section class="location-hero">
-    <picture><source type="image/webp" srcset="../brand_assets/contact/bey-1-480.webp 480w, ../brand_assets/contact/bey-1-960.webp 960w, ../brand_assets/contact/bey-1.webp 1470w" sizes="100vw"><img class="location-hero-slide active" fetchpriority="high" src="../brand_assets/contact/bey-1.jpg" alt="Le centre-ville de Beyrouth, une rue entre des façades de pierre"></picture>
-    <picture><source type="image/webp" srcset="../brand_assets/contact/bey-2-480.webp 480w, ../brand_assets/contact/bey-2-960.webp 960w, ../brand_assets/contact/bey-2.webp 1600w" sizes="100vw"><img class="location-hero-slide" loading="lazy" src="../brand_assets/contact/bey-2.jpg" alt="La place de l'Étoile à Beyrouth, la tour de l'horloge à midi"></picture>
-    <picture><source type="image/webp" srcset="../brand_assets/contact/bey-3-480.webp 480w, ../brand_assets/contact/bey-3-960.webp 960w, ../brand_assets/contact/bey-3.webp 1500w" sizes="100vw"><img class="location-hero-slide" loading="lazy" src="../brand_assets/contact/bey-3.jpg" alt="Beyrouth la nuit vue d'en haut, la marina et la corniche"></picture>
+    <picture><source type="image/webp" srcset="../brand_assets/contact/bey-1-480.webp 480w, ../brand_assets/contact/bey-1-750.webp 750w, ../brand_assets/contact/bey-1-960.webp 960w, ../brand_assets/contact/bey-1.webp 1470w" sizes="100vw"><img class="location-hero-slide active" fetchpriority="high" src="../brand_assets/contact/bey-1.jpg" alt="Le centre-ville de Beyrouth, une rue entre des façades de pierre"></picture>
+    <picture><source type="image/webp" data-srcset="../brand_assets/contact/bey-2-480.webp 480w, ../brand_assets/contact/bey-2-750.webp 750w, ../brand_assets/contact/bey-2-960.webp 960w, ../brand_assets/contact/bey-2.webp 1600w" sizes="100vw"><img class="location-hero-slide" data-src="../brand_assets/contact/bey-2.jpg" alt="La place de l'Étoile à Beyrouth, la tour de l'horloge à midi"></picture>
+    <picture><source type="image/webp" data-srcset="../brand_assets/contact/bey-3-480.webp 480w, ../brand_assets/contact/bey-3-750.webp 750w, ../brand_assets/contact/bey-3-960.webp 960w, ../brand_assets/contact/bey-3.webp 1500w" sizes="100vw"><img class="location-hero-slide" data-src="../brand_assets/contact/bey-3.jpg" alt="Beyrouth la nuit vue d'en haut, la marina et la corniche"></picture>
     <div class="location-names">
       <h1 data-i18n="location-h1">Écrivez-nous.</h1>
     </div>
@@ -399,6 +403,13 @@
     </div>
     <p class="enq-status" role="status" aria-live="polite"></p>
   </section>
+
+  <script>
+    /* Enter in a field sends, like any form */
+    document.querySelectorAll('.enquiry input').forEach(function(i){
+      i.addEventListener('keydown', function(e){ if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); document.querySelector('.enq-send').click(); } });
+    });
+  </script>
 
   <!-- CONTACT INFO -->
   <div class="contact-info">
@@ -476,7 +487,13 @@
       slides[cur].classList.add('active');
       /* honour reduced motion: keep a single static slide */
       if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      /* slides 2 and 3 load after the page, so the first photo and the form come first */
+      window.addEventListener('load', function(){
+        document.querySelectorAll('.location-hero [data-srcset]').forEach(function(x){ x.srcset = x.dataset.srcset; });
+        document.querySelectorAll('.location-hero [data-src]').forEach(function(x){ x.src = x.dataset.src; });
+      });
       setInterval(function(){
+        if (!slides[(cur + 1) % slides.length].naturalWidth) return; /* never fade to an unloaded slide */
         slides[cur].classList.remove('active');
         cur = (cur + 1) % slides.length;
         slides[cur].classList.add('active');
@@ -536,15 +553,19 @@
       var burger = document.querySelector('.nav-burger');
       var nav    = document.querySelector('.site-nav');
       if (!burger) return;
-      function closeMenu(){
-        nav.classList.remove('nav-open');
-        burger.setAttribute('aria-expanded','false');
-        document.body.style.overflow = '';
-      }
-      burger.addEventListener('click', function(){
-        var open = nav.classList.toggle('nav-open');
+      var fr = document.documentElement.lang === 'fr';
+      var behind = document.querySelectorAll('main, footer');
+      function setMenu(open){
+        nav.classList.toggle('nav-open', open);
         burger.setAttribute('aria-expanded', String(open));
+        burger.setAttribute('aria-label', open ? (fr ? 'Fermer le menu' : 'Close menu') : (fr ? 'Ouvrir le menu' : 'Open menu'));
         document.body.style.overflow = open ? 'hidden' : '';
+        behind.forEach(function(el){ el.inert = open; }); /* keyboard and screen readers stay in the open menu */
+      }
+      function closeMenu(){ setMenu(false); }
+      burger.addEventListener('click', function(){ setMenu(!nav.classList.contains('nav-open')); });
+      document.addEventListener('keydown', function(e){
+        if (e.key === 'Escape' && nav.classList.contains('nav-open')) { closeMenu(); burger.focus(); }
       });
       document.querySelectorAll('.nav-links a').forEach(function(a){
         a.addEventListener('click', closeMenu);
@@ -591,7 +612,7 @@
         gtag('js', new Date());
         gtag('config', GA_ID, { anonymize_ip: true });
         /* which projects and services people open, from the page body only (not nav or footer) */
-        var PROJECTS = ['red-room', 'the-long-table', 'after-dark', 'the-couture-salon', 'silhouettes', 'three-rooms'];
+        var PROJECTS = ['emergency-room', 'red-room', 'the-long-table', 'after-dark', 'the-couture-salon', 'silhouettes', 'three-rooms'];
         var SERVICES = ['private', 'weddings', 'brands', 'fashion-shows', 'brand-experiences'];
         document.addEventListener('click', function (ev) {
           var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;

@@ -31,9 +31,12 @@
   <!-- GA4 (G-L6SDE8HBFK) loads consent-gated via the banner script at the end of body -->
   <link rel="preload" href="Fonts/Syne-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="Fonts/Syne-Bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" type="image/webp" imagesrcset="brand_assets/concepts/red-room-01-hero-750.webp 750w, brand_assets/concepts/red-room-01-hero-1086.webp 1086w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="brand_assets/concepts/red-room-01-phone-750.webp 750w, brand_assets/concepts/red-room-01-phone-1086.webp 1086w" imagesizes="100vw" media="(max-width: 768px)" fetchpriority="high">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="brand_assets/concepts/red-room-01-hero-750.webp 750w, brand_assets/concepts/red-room-01-hero-1086.webp 1086w" imagesizes="100vw" media="(min-width: 769px)" fetchpriority="high">
   <noscript><style>#ast-loader{display:none!important}.rv,.rv-fade,.rv-m{opacity:1!important;transform:none!important}</style></noscript>
   <style>
+    @font-face { font-family: 'Syne Fallback'; src: local('Arial'), local('Roboto'); font-weight: 400 500; size-adjust: 97.7%; ascent-override: 94.7%; descent-override: 28.1%; line-gap-override: 0.0%; }
+    @font-face { font-family: 'Syne Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'), local('Roboto Bold'); font-weight: 600 800; size-adjust: 114.8%; ascent-override: 80.5%; descent-override: 23.9%; line-gap-override: 0.0%; }
     @font-face { font-family: 'Syne'; src: url('Fonts/Syne-Regular.woff2') format('woff2'), url('Fonts/Syne-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
     @font-face { font-family: 'Syne'; src: url('Fonts/Syne-Medium.woff2') format('woff2'), url('Fonts/Syne-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
     @font-face { font-family: 'Syne'; src: url('Fonts/Syne-SemiBold.woff2') format('woff2'), url('Fonts/Syne-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
@@ -60,7 +63,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Syne', Helvetica, Arial, sans-serif;
+      font-family: 'Syne', 'Syne Fallback', Helvetica, Arial, sans-serif;
       font-weight: 400;
       background: var(--bg);
       color: var(--text);
@@ -87,7 +90,7 @@
     }
 
     .nav-logo {
-      font-family: 'Syne', sans-serif;
+      font-family: 'Syne', 'Syne Fallback', sans-serif;
       font-size: 21px;
       font-weight: 700;
       letter-spacing: -0.01em;
@@ -104,7 +107,7 @@
     }
 
     .lang-btn {
-      font-family: 'Syne', sans-serif;
+      font-family: 'Syne', 'Syne Fallback', sans-serif;
       font-size: 9px;
       font-weight: 600;
       letter-spacing: 0.18em;
@@ -150,7 +153,7 @@
     }
 
     .ecrin-title {
-      font-family: 'Syne', sans-serif;
+      font-family: 'Syne', 'Syne Fallback', sans-serif;
       font-size: clamp(16px, 6.67vw, 99px);
       font-weight: 700;
       letter-spacing: -0.02em;
@@ -296,7 +299,7 @@
       top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
-      font-family: 'Syne', sans-serif;
+      font-family: 'Syne', 'Syne Fallback', sans-serif;
       font-size: 10px;
       font-weight: 600;
       letter-spacing: 0.3em;
@@ -382,7 +385,7 @@
     }
 
     .group-overlay .line {
-      font-family: 'Syne', sans-serif;
+      font-family: 'Syne', 'Syne Fallback', sans-serif;
       font-size: clamp(28px, 3.8vw, 56px);
       font-weight: 700;
       color: #fff;
@@ -482,7 +485,7 @@
     /* ── FOOTER ── */
     .st-mark { display:inline-block; text-decoration:none; }
     .brand-wm {
-      font-family: 'Syne', sans-serif !important;
+      font-family: 'Syne', 'Syne Fallback', sans-serif !important;
       font-size: 22px !important;
       font-weight: 700;
       letter-spacing: -0.01em;
@@ -680,7 +683,7 @@
     .ldr-inner { text-align: center; }
     .ldr-l1 {
       display: block;
-      font-family: 'Syne', sans-serif;
+      font-family: 'Syne', 'Syne Fallback', sans-serif;
       font-size: clamp(28px, 6vw, 72px);
       font-weight: 700;
       letter-spacing: -0.01em;
@@ -816,6 +819,22 @@
     .side:hover .side-label, .side:focus-visible .side-label { opacity: 0.55; }
     .side:focus-visible { outline: 2px solid currentColor; outline-offset: -6px; }
     @media (max-width: 768px) { .sides { grid-template-columns: 1fr; } .side { padding: 36px var(--pad) 32px; } .side + .side { border-left: 0; border-top: 1px solid var(--border); } }
+    /* ── DEC 2026 PASS: legibility and touch ── */
+    .lang-btn { font-size: 11px; }
+    /* built work: the name is always shown */
+    .built .m-cap { opacity: 1; transform: none; }
+    .m.built::after, .d-img.built::after { opacity: 1; background: linear-gradient(to top, rgba(0,0,0,0.78), rgba(0,0,0,0.42) 22%, transparent 58%); }
+    .m-cap-d { font-size: 11px; color: rgba(255,255,255,0.88); }
+    @media (hover: none), (max-width: 768px) {
+      .m::after, .d-img::after { content: ''; opacity: 1; background: linear-gradient(to top, rgba(0,0,0,0.78), rgba(0,0,0,0.42) 22%, transparent 58%); }
+      .m-cap { display: flex; opacity: 1; transform: none; }
+      .m-cap-d { font-size: 11px; letter-spacing: 0.12em; color: rgba(255,255,255,0.9); }
+    }
+    .m.built { aspect-ratio: 21 / 9; }
+    .m.built .m-cap { left: var(--pad); right: var(--pad); bottom: 24px; }
+    .insta-dot.active { background-clip: content-box; }
+    .insta-handle { font-size: 12px; }
+    @media (max-width: 768px) { .mosaic .m { grid-column: span 3; } .m.built { aspect-ratio: 4 / 3; } .hero-link .m-cap, .m.built .m-cap { bottom: 16px; } }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "LocalBusiness"], "@id": "https://ateliersanstitre.com/#org", "name": "Atelier Sans Titre", "url": "https://ateliersanstitre.com", "logo": "https://ateliersanstitre.com/brand_assets/logo.png", "image": "https://ateliersanstitre.com/brand_assets/og/home.jpg", "email": "hello@ateliersanstitre.com", "telephone": "+96178902628", "contactPoint": {"@type": "ContactPoint", "contactType": "enquiries", "telephone": "+96178902628", "email": "hello@ateliersanstitre.com", "availableLanguage": ["en", "fr"]}, "address": {"@type": "PostalAddress", "addressLocality": "Beirut", "addressCountry": "LB"}, "geo": {"@type": "GeoCoordinates", "latitude": 33.8870653, "longitude": 35.5206735}, "areaServed": ["Beirut", "Mount Lebanon", "Lebanon", "United Arab Emirates", "Saudi Arabia", "Qatar", "Kuwait", "Jordan"], "foundingDate": "2026", "founder": {"@type": "Person", "@id": "https://ateliersanstitre.com/#marc", "name": "Marc Azzi", "jobTitle": "Founder, architect and scenographer", "url": "https://ateliersanstitre.com/about.html"}, "parentOrganization": {"@type": "Organization", "@id": "https://azzistudios.com/#studio", "name": "Azzi Studios", "url": "https://azzistudios.com"}, "knowsLanguage": ["en", "fr"], "sameAs": ["https://www.instagram.com/ateliersanstitre", "https://www.facebook.com/ateliersanstitre"], "description": "Event scenography studio in Beirut. Weddings and private events, brand and corporate events, fashion shows."}, {"@type": "Service", "serviceType": "Wedding and private event scenography", "provider": {"@id": "https://ateliersanstitre.com/#org"}, "areaServed": ["Beirut", "Mount Lebanon", "Lebanon", "United Arab Emirates", "Saudi Arabia", "Qatar", "Kuwait", "Jordan"], "name": "Weddings and private events"}, {"@type": "Service", "serviceType": "Brand and corporate event scenography", "provider": {"@id": "https://ateliersanstitre.com/#org"}, "areaServed": ["Beirut", "Mount Lebanon", "Lebanon", "United Arab Emirates", "Saudi Arabia", "Qatar", "Kuwait", "Jordan"], "name": "Brand and corporate events"}, {"@type": "Service", "serviceType": "Fashion show scenography", "provider": {"@id": "https://ateliersanstitre.com/#org"}, "areaServed": ["Beirut", "Mount Lebanon", "Lebanon", "United Arab Emirates", "Saudi Arabia", "Qatar", "Kuwait", "Jordan"], "name": "Fashion shows"}, {"@type": "WebSite", "@id": "https://ateliersanstitre.com/#website", "name": "Atelier Sans Titre", "url": "https://ateliersanstitre.com"}]}</script>
 </head>
@@ -905,7 +924,7 @@
 
   <!-- ── HERO ── -->
   <section class="hero" aria-label="Featured work">
-    <a class="hero-link" href="red-room.html"><picture><source type="image/webp" srcset="brand_assets/concepts/red-room-01-hero-750.webp 750w, brand_assets/concepts/red-room-01-hero-1086.webp 1086w" sizes="100vw"><img fetchpriority="high" src="brand_assets/concepts/red-room-01.jpg"
+    <a class="hero-link" href="red-room.html"><picture><source media="(max-width: 768px)" type="image/webp" srcset="brand_assets/concepts/red-room-01-phone-750.webp 750w, brand_assets/concepts/red-room-01-phone-1086.webp 1086w" sizes="100vw"><source type="image/webp" srcset="brand_assets/concepts/red-room-01-hero-750.webp 750w, brand_assets/concepts/red-room-01-hero-1086.webp 1086w" sizes="100vw"><img fetchpriority="high" src="brand_assets/concepts/red-room-01.jpg"
       alt="A private dinner at Cheriff Tabet Gallery, Beirut, under red light: one long table laid with candles and flowers"
       style="object-position: center center;"
     ></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-dr-t">Red Room</span><span class="m-cap-d" data-i18n="proj-dr-d">Built 2026 · Private</span></span></a>
@@ -934,6 +953,12 @@
     </a>
   </section>
 
+  <!-- ── BUILT ── -->
+  <div class="sec-head rv-fade">
+    <span class="sec-label" data-i18n="built-label">Built</span>
+  </div>
+  <a class="m built" href="emergency-room.html"><picture><source media="(min-width: 769px)" type="image/webp" srcset="brand_assets/concepts/emergency-room-01-hero-960.webp 960w, brand_assets/concepts/emergency-room-01-hero-1600.webp 1600w, brand_assets/concepts/emergency-room-01-hero-2400.webp 2400w" sizes="100vw"><source type="image/webp" srcset="brand_assets/concepts/emergency-room-01-480.webp 480w, brand_assets/concepts/emergency-room-01-750.webp 750w, brand_assets/concepts/emergency-room-01-960.webp 960w, brand_assets/concepts/emergency-room-01.webp 1500w" sizes="100vw"><img loading="lazy" src="brand_assets/concepts/emergency-room-01.jpg" alt="Clothes on wooden hangers across a pale wall above a black rail, Emergency Room by Eric Ritter, Art Affair, Beirut"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-er-t">Emergency Room</span><span class="m-cap-d" data-i18n="proj-er-d">Built 2026 · Brands</span></span></a>
+
   <!-- ── CONCEPTS ── -->
   <div class="sec-head rv-fade" id="work">
     <span class="sec-label" data-i18n="work-label">Concepts</span>
@@ -941,12 +966,12 @@
   </div>
 
   <div class="mosaic">
-    <div class="m"><picture><source type="image/webp" srcset="brand_assets/concepts/the-long-table-01-480.webp 480w, brand_assets/concepts/the-long-table-01-960.webp 960w, brand_assets/concepts/the-long-table-01.webp 1122w" sizes="33vw"><img loading="lazy" src="brand_assets/concepts/the-long-table-01.jpg" alt="Concept render, a long dinner table under a draped canopy at dusk"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-e2-t">The Long Table</span><span class="m-cap-d" data-i18n="proj-e2-d">Concept · Private</span></span></div>
-    <div class="m"><picture><source type="image/webp" srcset="brand_assets/concepts/the-couture-salon-01-480.webp 480w, brand_assets/concepts/the-couture-salon-01-960.webp 960w, brand_assets/concepts/the-couture-salon-01.webp 1122w" sizes="33vw"><img loading="lazy" src="brand_assets/concepts/the-couture-salon-01.jpg" alt="Concept render, a dark salon with a vertical slit of warm light"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-b1-t">The Couture Salon</span><span class="m-cap-d" data-i18n="proj-b1-d">Concept · Brands</span></span></div>
-    <div class="m"><picture><source type="image/webp" srcset="brand_assets/concepts/after-dark-01-480.webp 480w, brand_assets/concepts/after-dark-01.webp 941w" sizes="33vw"><img loading="lazy" src="brand_assets/concepts/after-dark-01.jpg" alt="Concept render, a wall of red light with guests in silhouette"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-e3-t">After Dark</span><span class="m-cap-d" data-i18n="proj-e3-d">Concept · Brands</span></span></div>
-    <div class="m"><picture><source type="image/webp" srcset="brand_assets/concepts/study-linen-01-480.webp 480w, brand_assets/concepts/study-linen-01-960.webp 960w, brand_assets/concepts/study-linen-01.webp 1800w" sizes="33vw"><img loading="lazy" src="brand_assets/concepts/study-linen-01.jpg" alt="Concept render, a lit linen vault with guests walking through"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-s1-t">The Vault</span><span class="m-cap-d" data-i18n="proj-s1-d">Concept · Brands</span></span></div>
-    <div class="m"><picture><source type="image/webp" srcset="brand_assets/concepts/silhouettes-01-480.webp 480w, brand_assets/concepts/silhouettes-01-960.webp 960w, brand_assets/concepts/silhouettes-01.webp 1122w" sizes="33vw"><img loading="lazy" src="brand_assets/concepts/silhouettes-01.jpg" alt="Concept render, a wall of red fluted glass catching the light"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-b3-t">Silhouettes</span><span class="m-cap-d" data-i18n="proj-b3-d">Concept · Brands</span></span></div>
-    <div class="m"><picture><source type="image/webp" srcset="brand_assets/concepts/study-stone-01-480.webp 480w, brand_assets/concepts/study-stone-01-960.webp 960w, brand_assets/concepts/study-stone-01.webp 1800w" sizes="33vw"><img loading="lazy" src="brand_assets/concepts/study-stone-01.jpg" alt="Concept render, a steel plinth against grey plaster in daylight"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-s2-t">The Plinth</span><span class="m-cap-d" data-i18n="proj-s2-d">Concept · Brands</span></span></div>
+    <div class="m"><picture><source type="image/webp" srcset="brand_assets/concepts/the-long-table-01-480.webp 480w, brand_assets/concepts/the-long-table-01-750.webp 750w, brand_assets/concepts/the-long-table-01-960.webp 960w, brand_assets/concepts/the-long-table-01.webp 1122w" sizes="(max-width: 768px) 50vw, 34vw"><img loading="lazy" src="brand_assets/concepts/the-long-table-01.jpg" alt="Concept render, a long dinner table under a draped canopy at dusk"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-e2-t">The Long Table</span><span class="m-cap-d" data-i18n="proj-e2-d">Concept · Private</span></span></div>
+    <div class="m"><picture><source type="image/webp" srcset="brand_assets/concepts/the-couture-salon-01-480.webp 480w, brand_assets/concepts/the-couture-salon-01-750.webp 750w, brand_assets/concepts/the-couture-salon-01-960.webp 960w, brand_assets/concepts/the-couture-salon-01.webp 1122w" sizes="(max-width: 768px) 50vw, 34vw"><img loading="lazy" src="brand_assets/concepts/the-couture-salon-01.jpg" alt="Concept render, a dark salon with a vertical slit of warm light"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-b1-t">The Couture Salon</span><span class="m-cap-d" data-i18n="proj-b1-d">Concept · Brands</span></span></div>
+    <div class="m"><picture><source type="image/webp" srcset="brand_assets/concepts/after-dark-01-480.webp 480w, brand_assets/concepts/after-dark-01.webp 941w" sizes="(max-width: 768px) 50vw, 34vw"><img loading="lazy" src="brand_assets/concepts/after-dark-01.jpg" alt="Concept render, a wall of red light with guests in silhouette"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-e3-t">After Dark</span><span class="m-cap-d" data-i18n="proj-e3-d">Concept · Brands</span></span></div>
+    <div class="m"><picture><source type="image/webp" srcset="brand_assets/concepts/study-linen-01-480.webp 480w, brand_assets/concepts/study-linen-01-750.webp 750w, brand_assets/concepts/study-linen-01-960.webp 960w, brand_assets/concepts/study-linen-01.webp 1800w" sizes="(max-width: 768px) 75vw, 50vw"><img loading="lazy" src="brand_assets/concepts/study-linen-01.jpg" alt="Concept render, a lit linen vault with guests walking through"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-s1-t">The Vault</span><span class="m-cap-d" data-i18n="proj-s1-d">Concept · Brands</span></span></div>
+    <div class="m"><picture><source type="image/webp" srcset="brand_assets/concepts/silhouettes-01-480.webp 480w, brand_assets/concepts/silhouettes-01-750.webp 750w, brand_assets/concepts/silhouettes-01-960.webp 960w, brand_assets/concepts/silhouettes-01.webp 1122w" sizes="(max-width: 768px) 50vw, 34vw"><img loading="lazy" src="brand_assets/concepts/silhouettes-01.jpg" alt="Concept render, a wall of red fluted glass catching the light"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-b3-t">Silhouettes</span><span class="m-cap-d" data-i18n="proj-b3-d">Concept · Brands</span></span></div>
+    <div class="m"><picture><source type="image/webp" srcset="brand_assets/concepts/study-stone-01-480.webp 480w, brand_assets/concepts/study-stone-01-750.webp 750w, brand_assets/concepts/study-stone-01-960.webp 960w, brand_assets/concepts/study-stone-01.webp 1800w" sizes="(max-width: 768px) 75vw, 50vw"><img loading="lazy" src="brand_assets/concepts/study-stone-01.jpg" alt="Concept render, a steel plinth against grey plaster in daylight"></picture><span class="m-cap"><span class="m-cap-t" data-i18n="proj-s2-t">The Plinth</span><span class="m-cap-d" data-i18n="proj-s2-d">Concept · Brands</span></span></div>
   </div>
 
   <!-- ── LOCATION ── -->
@@ -960,7 +985,7 @@
 
   <!-- ── PART OF AZZI STUDIOS ── -->
   <section class="group-img rv-fade">
-    <picture><source media="(min-width: 769px)" type="image/webp" srcset="brand_assets/concepts/home-hero-wide-750.webp 750w, brand_assets/concepts/home-hero-wide-1122.webp 1122w" sizes="100vw"><source type="image/webp" srcset="brand_assets/concepts/home-hero-480.webp 480w, brand_assets/concepts/home-hero-960.webp 960w, brand_assets/concepts/home-hero.webp 1122w" sizes="100vw"><img loading="lazy" src="brand_assets/concepts/home-hero.jpg" alt="Concept render, long tables under light shafts in a stone hall"></picture>
+    <picture><source media="(min-width: 769px)" type="image/webp" srcset="brand_assets/concepts/home-hero-wide-750.webp 750w, brand_assets/concepts/home-hero-wide-1122.webp 1122w" sizes="100vw"><source type="image/webp" srcset="brand_assets/concepts/home-hero-480.webp 480w, brand_assets/concepts/home-hero-750.webp 750w, brand_assets/concepts/home-hero-960.webp 960w, brand_assets/concepts/home-hero.webp 1122w" sizes="100vw"><img loading="lazy" src="brand_assets/concepts/home-hero.jpg" alt="Concept render, long tables under light shafts in a stone hall"></picture>
     <div class="group-overlay">
       <a class="line" href="index.html">Sans Titre</a>
       <a class="line-azzi" href="https://azzistudios.com" target="_blank" rel="noopener">azzi studios</a>
@@ -974,13 +999,13 @@
     </div>
     <div class="insta-track">
       <a class="insta-item" href="https://www.instagram.com/p/Dc8uV2QqoUK/" target="_blank" rel="noopener">
-        <picture><source type="image/webp" srcset="brand_assets/concepts/red-room-01-480.webp 480w, brand_assets/concepts/red-room-01-960.webp 960w, brand_assets/concepts/red-room-01.webp 1086w" sizes="(max-width: 768px) 100vw, 33vw"><img loading="lazy" src="brand_assets/concepts/red-room-01.jpg" alt="Red Room, a private dinner at Cheriff Tabet Gallery, Beirut, on Instagram"></picture>
+        <picture><source type="image/webp" srcset="brand_assets/concepts/red-room-01-480.webp 480w, brand_assets/concepts/red-room-01-750.webp 750w, brand_assets/concepts/red-room-01-960.webp 960w, brand_assets/concepts/red-room-01.webp 1086w" sizes="(max-width: 768px) 100vw, 33vw"><img loading="lazy" src="brand_assets/concepts/red-room-01.jpg" alt="Red Room, a private dinner at Cheriff Tabet Gallery, Beirut, on Instagram"></picture>
       </a>
       <a class="insta-item" href="https://www.instagram.com/p/Dc8uYurqJ9N/" target="_blank" rel="noopener">
-        <picture><source type="image/webp" srcset="brand_assets/concepts/red-room-02-480.webp 480w, brand_assets/concepts/red-room-02-960.webp 960w, brand_assets/concepts/red-room-02.webp 1086w" sizes="(max-width: 768px) 100vw, 33vw"><img loading="lazy" src="brand_assets/concepts/red-room-02.jpg" alt="The long table at Cheriff Tabet Gallery, Beirut, on Instagram"></picture>
+        <picture><source type="image/webp" srcset="brand_assets/concepts/red-room-02-480.webp 480w, brand_assets/concepts/red-room-02-750.webp 750w, brand_assets/concepts/red-room-02-960.webp 960w, brand_assets/concepts/red-room-02.webp 1086w" sizes="(max-width: 768px) 100vw, 33vw"><img loading="lazy" src="brand_assets/concepts/red-room-02.jpg" alt="The long table at Cheriff Tabet Gallery, Beirut, on Instagram"></picture>
       </a>
       <a class="insta-item" href="https://www.instagram.com/p/Dc8uMCBqZxl/" target="_blank" rel="noopener">
-        <picture><source type="image/webp" srcset="brand_assets/concepts/red-room-03-480.webp 480w, brand_assets/concepts/red-room-03-960.webp 960w, brand_assets/concepts/red-room-03.webp 1125w" sizes="(max-width: 768px) 100vw, 33vw"><img loading="lazy" src="brand_assets/concepts/red-room-03.jpg" alt="Martini glasses on the bar at Cheriff Tabet Gallery, Beirut, on Instagram"></picture>
+        <picture><source type="image/webp" srcset="brand_assets/concepts/red-room-03-480.webp 480w, brand_assets/concepts/red-room-03-750.webp 750w, brand_assets/concepts/red-room-03-960.webp 960w, brand_assets/concepts/red-room-03.webp 1125w" sizes="(max-width: 768px) 100vw, 33vw"><img loading="lazy" src="brand_assets/concepts/red-room-03.jpg" alt="Martini glasses on the bar at Cheriff Tabet Gallery, Beirut, on Instagram"></picture>
       </a>
     </div>
     <div class="insta-dots">
@@ -1116,15 +1141,19 @@
       var burger = document.querySelector('.nav-burger');
       var nav    = document.querySelector('.site-nav');
       if (!burger) return;
-      function closeMenu(){
-        nav.classList.remove('nav-open');
-        burger.setAttribute('aria-expanded','false');
-        document.body.style.overflow = '';
-      }
-      burger.addEventListener('click', function(){
-        var open = nav.classList.toggle('nav-open');
+      var fr = document.documentElement.lang === 'fr';
+      var behind = document.querySelectorAll('main, footer');
+      function setMenu(open){
+        nav.classList.toggle('nav-open', open);
         burger.setAttribute('aria-expanded', String(open));
+        burger.setAttribute('aria-label', open ? (fr ? 'Fermer le menu' : 'Close menu') : (fr ? 'Ouvrir le menu' : 'Open menu'));
         document.body.style.overflow = open ? 'hidden' : '';
+        behind.forEach(function(el){ el.inert = open; }); /* keyboard and screen readers stay in the open menu */
+      }
+      function closeMenu(){ setMenu(false); }
+      burger.addEventListener('click', function(){ setMenu(!nav.classList.contains('nav-open')); });
+      document.addEventListener('keydown', function(e){
+        if (e.key === 'Escape' && nav.classList.contains('nav-open')) { closeMenu(); burger.focus(); }
       });
       document.querySelectorAll('.nav-links a').forEach(function(a){
         a.addEventListener('click', closeMenu);
@@ -1198,7 +1227,7 @@
         gtag('js', new Date());
         gtag('config', GA_ID, { anonymize_ip: true });
         /* which projects and services people open, from the page body only (not nav or footer) */
-        var PROJECTS = ['red-room', 'the-long-table', 'after-dark', 'the-couture-salon', 'silhouettes', 'three-rooms'];
+        var PROJECTS = ['emergency-room', 'red-room', 'the-long-table', 'after-dark', 'the-couture-salon', 'silhouettes', 'three-rooms'];
         var SERVICES = ['private', 'weddings', 'brands', 'fashion-shows', 'brand-experiences'];
         document.addEventListener('click', function (ev) {
           var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
