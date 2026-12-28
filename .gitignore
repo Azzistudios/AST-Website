@@ -1,2 +1,9 @@
 .DS_Store
 *.code-workspace
+# internal files: everything in this repo is published on the domain
+CLAUDE.md
+AGENTS.md
+build_fr.py
+serve.py
+.claude/
+temporary screenshots/
