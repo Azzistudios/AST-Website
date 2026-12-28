@@ -153,7 +153,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ateliersanstitre.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ateliersanstitre.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ateliersanstitre.com/"/>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
       <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/red-room-01.jpg</image:loc></image:image>
@@ -166,13 +166,14 @@
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/home-hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/red-room-02.jpg</image:loc></image:image>
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/red-room-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-01.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ateliersanstitre.com/fr/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://ateliersanstitre.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ateliersanstitre.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ateliersanstitre.com/"/>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/red-room-01.jpg</image:loc></image:image>
@@ -185,6 +186,7 @@
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/home-hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/red-room-02.jpg</image:loc></image:image>
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/red-room-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-01.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ateliersanstitre.com/privacy.html</loc>
@@ -275,7 +277,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ateliersanstitre.com/work.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ateliersanstitre.com/fr/work.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ateliersanstitre.com/work.html"/>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/red-room-01.jpg</image:loc></image:image>
@@ -285,13 +287,14 @@
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/silhouettes-01.jpg</image:loc></image:image>
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/three-rooms-03.jpg</image:loc></image:image>
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/study-linen-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-01.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ateliersanstitre.com/fr/work.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://ateliersanstitre.com/work.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ateliersanstitre.com/fr/work.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ateliersanstitre.com/work.html"/>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/red-room-01.jpg</image:loc></image:image>
@@ -301,6 +304,21 @@
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/silhouettes-01.jpg</image:loc></image:image>
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/three-rooms-03.jpg</image:loc></image:image>
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/study-linen-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-01.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ateliersanstitre.com/emergency-room.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ateliersanstitre.com/emergency-room.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ateliersanstitre.com/fr/emergency-room.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ateliersanstitre.com/emergency-room.html"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-05.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ateliersanstitre.com/red-room.html</loc>
@@ -313,6 +331,20 @@
       <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/red-room-01.jpg</image:loc></image:image>
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/red-room-02.jpg</image:loc></image:image>
     <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/red-room-03.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ateliersanstitre.com/fr/emergency-room.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ateliersanstitre.com/emergency-room.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ateliersanstitre.com/fr/emergency-room.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ateliersanstitre.com/emergency-room.html"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ateliersanstitre.com/brand_assets/concepts/emergency-room-05.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ateliersanstitre.com/fr/red-room.html</loc>
