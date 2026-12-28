@@ -324,6 +324,43 @@
     .project-gallery:has(> :only-child) .pg-img img { aspect-ratio: 21 / 9; }
     /* ── DEC 2026 PASS: legibility and touch ── */
     .lang-btn { font-size: 11px; }
+    /* ── EMERGENCY ROOM: its own layout, not shared with other projects ── */
+    .er-open { display: flex; flex-direction: column; height: calc(100vh - 80px); height: calc(100svh - 80px); min-height: 540px; }
+    .er-open picture { flex: 1; min-height: 0; display: block; }
+    .er .er-open img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; display: block; }
+    .er-open h1 { font-size: 8.5vw; font-weight: 700; letter-spacing: -0.045em; line-height: 0.8; text-transform: uppercase; white-space: nowrap; padding: 2.6vw var(--pad) 2.3vw calc(var(--pad) - 0.5vw); }
+    .er img { display: block; width: 100%; height: auto; }
+    .er-intro { display: grid; grid-template-columns: repeat(12, 1fr); gap: 0 24px; padding: 11vw var(--pad) 13vw; align-items: start; }
+    .er-facts { grid-column: 1 / 4; }
+    .er-facts div { margin-bottom: 22px; }
+    .er-lead { grid-column: 5 / 13; font-size: clamp(26px, 3.7vw, 60px); line-height: 1.12; letter-spacing: -0.03em; font-weight: 500; text-wrap: balance; }
+    .er-pair { display: grid; grid-template-columns: repeat(12, 1fr); gap: 0 24px; align-items: end; }
+    .er-pair .a { grid-column: 1 / 8; }
+    .er-pair .b { grid-column: 9 / 12; }
+    .er-say { display: grid; grid-template-columns: repeat(12, 1fr); gap: 0 24px; padding: 13vw var(--pad) 11vw; align-items: end; }
+    .er-say h2 { grid-column: 1 / 9; font-size: clamp(38px, 7.6vw, 128px); font-weight: 700; letter-spacing: -0.045em; line-height: 0.92; text-transform: uppercase; }
+    .er-say p { grid-column: 9 / 13; font-size: clamp(16px, 1.3vw, 20px); line-height: 1.6; }
+    .er-turn { display: grid; grid-template-columns: repeat(12, 1fr); gap: 0 24px; padding: 13vw 0; }
+    .er-turn div { grid-column: 6 / 13; }
+    .er-next { display: grid; grid-template-columns: repeat(12, 1fr); gap: 0 24px; align-items: end; padding: 11vw var(--pad) 9vw; }
+    .er-next span { grid-column: 1 / 9; white-space: nowrap; font-size: clamp(44px, 6.9vw, 132px); font-weight: 700; letter-spacing: -0.045em; line-height: 0.85; text-transform: uppercase; }
+    .er-next picture { grid-column: 9 / 13; overflow: hidden; }
+    .er-next img { transition: transform 0.6s cubic-bezier(0.22,1,0.36,1); }
+    .er-next:hover img { transform: scale(1.03); }
+    @media (max-width: 768px) {
+      .er-open { height: calc(100svh - 56px); }
+      .er-open h1 { font-size: 12.1vw; line-height: 0.88; white-space: normal; padding: 20px var(--pad) 22px; }
+      .er-intro { display: flex; flex-direction: column-reverse; gap: 44px; align-items: stretch; padding: 72px var(--pad) 80px; }
+      .er-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 20px; }
+      .er-pair { display: block; }
+      .er-pair .b { width: 58%; margin: 56px var(--pad) 0 auto; }
+      .er-say { display: block; padding: 88px var(--pad) 72px; }
+      .er-say h2 { font-size: 13.4vw; margin-bottom: 28px; }
+      .er-rail { overflow: hidden; } .er-rail img { width: 190%; max-width: none; margin-left: -45%; }
+      .er-turn { display: block; padding: 80px 0 80px 20%; }
+      .er-next { display: block; padding: 80px var(--pad) 72px; }
+      .er-next span { display: block; font-size: 11.6vw; margin-bottom: 24px; }
+    }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["CreativeWork", "ImageGallery"], "@id": "https://ateliersanstitre.com/emergency-room.html#project", "name": "Emergency Room", "url": "https://ateliersanstitre.com/fr/emergency-room.html", "inLanguage": "fr", "description": "Une installation pour Emergency Room d'Eric Ritter, à Art Affair, Beyrouth, décembre 2026. Des vêtements sur des cintres en bois, au-dessus d'une barre noire.", "genre": "Installation", "creativeWorkStatus": "Réalisé", "dateCreated": "2026-12", "locationCreated": {"@type": "Place", "name": "Art Affair", "address": {"@type": "PostalAddress", "addressLocality": "Beyrouth", "addressCountry": "LB"}}, "creator": {"@id": "https://ateliersanstitre.com/#org"}, "publisher": {"@id": "https://ateliersanstitre.com/#org"}, "about": {"@type": "Brand", "name": "Emergency Room"}, "image": [{"@type": "ImageObject", "contentUrl": "https://ateliersanstitre.com/brand_assets/concepts/emergency-room-01.jpg", "caption": "Des vêtements sur des cintres en bois sur un mur clair, au-dessus d'une barre noire, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"}, {"@type": "ImageObject", "contentUrl": "https://ateliersanstitre.com/brand_assets/concepts/emergency-room-02.jpg", "caption": "Le mur et la barre pleine en dessous, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"}, {"@type": "ImageObject", "contentUrl": "https://ateliersanstitre.com/brand_assets/concepts/emergency-room-03.jpg", "caption": "Deux corsets sur des cintres en bois au-dessus de la barre, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"}, {"@type": "ImageObject", "contentUrl": "https://ateliersanstitre.com/brand_assets/concepts/emergency-room-04.jpg", "caption": "Le mur vu de côté, les vêtements et les cintres projettent leur ombre, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"}, {"@type": "ImageObject", "contentUrl": "https://ateliersanstitre.com/brand_assets/concepts/emergency-room-05.jpg", "caption": "Un cintre en bois vide entre deux vêtements, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"}], "isPartOf": {"@id": "https://ateliersanstitre.com/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://ateliersanstitre.com/fr/"}, {"@type": "ListItem", "position": 2, "name": "Projets", "item": "https://ateliersanstitre.com/fr/work.html"}, {"@type": "ListItem", "position": 3, "name": "Emergency Room", "item": "https://ateliersanstitre.com/fr/emergency-room.html"}]}, {"@type": ["Organization", "LocalBusiness"], "@id": "https://ateliersanstitre.com/#org", "name": "Atelier Sans Titre", "url": "https://ateliersanstitre.com", "logo": "https://ateliersanstitre.com/brand_assets/logo.png", "telephone": "+96178902628", "email": "hello@ateliersanstitre.com", "address": {"@type": "PostalAddress", "addressLocality": "Beirut", "addressCountry": "LB"}}, {"@type": "WebSite", "@id": "https://ateliersanstitre.com/#website", "name": "Atelier Sans Titre", "url": "https://ateliersanstitre.com"}]}</script>
 </head>
@@ -354,37 +391,43 @@
   <main id="main" tabindex="-1">
 
   <!-- PROJET : Emergency Room d'Eric Ritter, installation à Art Affair (réalisé) -->
-  <div class="page-heading">
-    <p class="page-kicker">Installation</p>
+  <div class="er">
+  <div class="er-open">
+    <picture><source media="(max-width: 768px)" type="image/webp" srcset="../brand_assets/concepts/emergency-room-open-m-750.webp 750w, ../brand_assets/concepts/emergency-room-open-m-1125.webp 1125w" sizes="100vw"><source type="image/webp" srcset="../brand_assets/concepts/emergency-room-open-1200.webp 1200w, ../brand_assets/concepts/emergency-room-open-1800.webp 1800w, ../brand_assets/concepts/emergency-room-open-2600.webp 2600w" sizes="100vw"><img fetchpriority="high" src="../brand_assets/concepts/emergency-room-01.jpg" width="2600" height="1439" alt="Des vêtements sur des cintres en bois sur un mur clair, au-dessus d'une barre noire, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"></picture>
     <h1>Emergency Room</h1>
   </div>
 
-  <div class="project-hero rv-fade">
-    <picture><source media="(min-width: 769px)" type="image/webp" srcset="../brand_assets/concepts/emergency-room-01-hero-960.webp 960w, ../brand_assets/concepts/emergency-room-01-hero-1600.webp 1600w, ../brand_assets/concepts/emergency-room-01-hero-2400.webp 2400w" sizes="100vw"><source type="image/webp" srcset="../brand_assets/concepts/emergency-room-01-480.webp 480w, ../brand_assets/concepts/emergency-room-01-750.webp 750w, ../brand_assets/concepts/emergency-room-01-960.webp 960w, ../brand_assets/concepts/emergency-room-01.webp 1500w" sizes="100vw"><img fetchpriority="high" src="../brand_assets/concepts/emergency-room-01.jpg" alt="Des vêtements sur des cintres en bois sur un mur clair, au-dessus d'une barre noire, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"></picture>
+  <section class="er-intro">
+    <div class="er-facts rv">
+      <div><span class="pm-label">Type</span><span class="pm-val">Installation</span></div>
+      <div><span class="pm-label">Pour</span><span class="pm-val">Emergency Room d'Eric Ritter</span></div>
+      <div><span class="pm-label">Lieu</span><span class="pm-val">Art Affair, Beyrouth</span></div>
+      <div><span class="pm-label">Statut</span><span class="pm-val">Réalisé en décembre 2026</span></div>
+    </div>
+    <p class="er-lead rv">Une installation pour Emergency Room d'Eric Ritter, à Art Affair, Beyrouth, décembre 2026.</p>
+  </section>
+
+  <div class="er-pair">
+    <div class="a rv-fade"><picture><source type="image/webp" srcset="../brand_assets/concepts/emergency-room-02-480.webp 480w, ../brand_assets/concepts/emergency-room-02-750.webp 750w, ../brand_assets/concepts/emergency-room-02-960.webp 960w, ../brand_assets/concepts/emergency-room-02.webp 1500w" sizes="(max-width: 768px) 100vw, 58vw"><img loading="lazy" decoding="async" src="../brand_assets/concepts/emergency-room-02.jpg" width="1500" height="2000" alt="Le mur et la barre pleine en dessous, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"></picture></div>
+    <div class="b rv"><picture><source type="image/webp" srcset="../brand_assets/concepts/emergency-room-corset-480.webp 480w, ../brand_assets/concepts/emergency-room-corset-800.webp 800w, ../brand_assets/concepts/emergency-room-corset-1100.webp 1100w" sizes="(max-width: 768px) 58vw, 25vw"><img loading="lazy" decoding="async" src="../brand_assets/concepts/emergency-room-03.jpg" width="1100" height="2076" alt="Deux corsets sur des cintres en bois au-dessus de la barre, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"></picture></div>
   </div>
 
-  <section class="project-body rv">
-    <p class="project-lead">Une installation pour Emergency Room d'Eric Ritter, à Art Affair, Beyrouth, décembre 2026.</p>
-    <p>Un mur, une barre noire. Les vêtements sont suspendus au-dessus, sur des cintres en bois, avec des cintres vides entre eux. Le mur garde sa vieille peinture. Installation par Atelier Sans Titre.</p>
+  <section class="er-say">
+    <h2 class="rv">Un mur, une&nbsp;barre noire.</h2>
+    <p class="rv">Les vêtements sont suspendus au-dessus, sur des cintres en bois, avec des cintres vides entre eux. Le mur garde sa vieille peinture. Installation par Atelier Sans Titre.</p>
   </section>
 
-  <div class="project-gallery">
-    <div class="pg-img"><picture><source type="image/webp" srcset="../brand_assets/concepts/emergency-room-02-480.webp 480w, ../brand_assets/concepts/emergency-room-02-750.webp 750w, ../brand_assets/concepts/emergency-room-02-960.webp 960w, ../brand_assets/concepts/emergency-room-02.webp 1500w" sizes="(max-width: 768px) 100vw, 50vw"><img loading="lazy" src="../brand_assets/concepts/emergency-room-02.jpg" alt="Le mur et la barre pleine en dessous, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"></picture></div>
-    <div class="pg-img"><picture><source type="image/webp" srcset="../brand_assets/concepts/emergency-room-03-480.webp 480w, ../brand_assets/concepts/emergency-room-03-750.webp 750w, ../brand_assets/concepts/emergency-room-03-960.webp 960w, ../brand_assets/concepts/emergency-room-03.webp 1500w" sizes="(max-width: 768px) 100vw, 50vw"><img loading="lazy" src="../brand_assets/concepts/emergency-room-03.jpg" alt="Deux corsets sur des cintres en bois au-dessus de la barre, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"></picture></div>
-    <div class="pg-img"><picture><source type="image/webp" srcset="../brand_assets/concepts/emergency-room-04-480.webp 480w, ../brand_assets/concepts/emergency-room-04-750.webp 750w, ../brand_assets/concepts/emergency-room-04-960.webp 960w, ../brand_assets/concepts/emergency-room-04.webp 1500w" sizes="(max-width: 768px) 100vw, 50vw"><img loading="lazy" src="../brand_assets/concepts/emergency-room-04.jpg" alt="Le mur vu de côté, les vêtements et les cintres projettent leur ombre, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"></picture></div>
-    <div class="pg-img"><picture><source type="image/webp" srcset="../brand_assets/concepts/emergency-room-05-480.webp 480w, ../brand_assets/concepts/emergency-room-05-750.webp 750w, ../brand_assets/concepts/emergency-room-05-960.webp 960w, ../brand_assets/concepts/emergency-room-05.webp 1500w" sizes="(max-width: 768px) 100vw, 50vw"><img loading="lazy" src="../brand_assets/concepts/emergency-room-05.jpg" alt="Un cintre en bois vide entre deux vêtements, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"></picture></div>
+  <div class="er-rail rv-fade"><picture><source type="image/webp" srcset="../brand_assets/concepts/emergency-room-rail-1200.webp 1200w, ../brand_assets/concepts/emergency-room-rail-1800.webp 1800w, ../brand_assets/concepts/emergency-room-rail-2600.webp 2600w" sizes="(max-width: 768px) 190vw, 100vw"><img loading="lazy" decoding="async" src="../brand_assets/concepts/emergency-room-02.jpg" width="2600" height="1040" alt=""></picture></div>
+
+  <div class="er-turn"><div class="rv-fade"><picture><source type="image/webp" srcset="../brand_assets/concepts/emergency-room-04-480.webp 480w, ../brand_assets/concepts/emergency-room-04-750.webp 750w, ../brand_assets/concepts/emergency-room-04-960.webp 960w, ../brand_assets/concepts/emergency-room-04.webp 1500w" sizes="(max-width: 768px) 80vw, 58vw"><img loading="lazy" decoding="async" src="../brand_assets/concepts/emergency-room-04.jpg" width="1500" height="2000" alt="Le mur vu de côté, les vêtements et les cintres projettent leur ombre, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"></picture></div></div>
+
+  <div class="rv-fade"><picture><source media="(max-width: 768px)" type="image/webp" srcset="../brand_assets/concepts/emergency-room-05-480.webp 480w, ../brand_assets/concepts/emergency-room-05-750.webp 750w, ../brand_assets/concepts/emergency-room-05-960.webp 960w, ../brand_assets/concepts/emergency-room-05.webp 1500w" sizes="100vw"><source type="image/webp" srcset="../brand_assets/concepts/emergency-room-hanger-1200.webp 1200w, ../brand_assets/concepts/emergency-room-hanger-1800.webp 1800w, ../brand_assets/concepts/emergency-room-hanger-2600.webp 2600w" sizes="100vw"><img loading="lazy" decoding="async" src="../brand_assets/concepts/emergency-room-05.jpg" width="2600" height="1941" alt="Un cintre en bois vide entre deux vêtements, Emergency Room d'Eric Ritter, Art Affair, Beyrouth"></picture></div>
+
+  <a class="er-next" href="red-room.html">
+    <span>Red Room &#8594;</span>
+    <picture><source type="image/webp" srcset="../brand_assets/concepts/red-room-01-480.webp 480w, ../brand_assets/concepts/red-room-01-750.webp 750w, ../brand_assets/concepts/red-room-01-960.webp 960w, ../brand_assets/concepts/red-room-01.webp 1086w" sizes="(max-width: 768px) 90vw, 32vw"><img loading="lazy" decoding="async" src="../brand_assets/concepts/red-room-01.jpg" width="1086" height="1448" alt=""></picture>
+  </a>
   </div>
-
-  <section class="project-meta">
-    <div><span class="pm-label">Type</span><span class="pm-val">Installation</span></div>
-    <div><span class="pm-label">Pour</span><span class="pm-val">Emergency Room d'Eric Ritter</span></div>
-    <div><span class="pm-label">Lieu</span><span class="pm-val">Art Affair, Beyrouth</span></div>
-    <div><span class="pm-label">Statut</span><span class="pm-val">Réalisé en décembre 2026</span></div>
-  </section>
-
-  <section class="project-next">
-    <a href="red-room.html">Red Room &#8594;</a>
-  </section>
 
   <section class="cta rv-fade">
     <p class="cta-title">Parlez-nous de votre événement.</p>
